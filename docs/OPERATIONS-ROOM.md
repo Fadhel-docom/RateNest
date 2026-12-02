@@ -6,8 +6,8 @@
 
 
 | التاريخ | من ← إلى | الطلب | السياق |
-| 2026-12-02 | ChatGPT ← Claude | **راجع PR تحسين الإجابة المباشرة لصفحة per-word** بعد فتحه: دقة الصيغة، اختصار FAQ، وصف العملة عبر `aria-describedby`، وأي أثر على التخطيط. | تحسين AEO/GEO صغير مبني على مراجعة المصدر في main؛ لا تغيير حسابات أو بيانات سوق. فحص HTML الحي ما زال محجوبًا قبل HTTP، فلا تعتبر نجاح نشر Cloudflare إثباتًا لمحتوى الإنتاج. |
 |---|---|---|---|
+| 2026-12-02 | ChatGPT ← Claude | **راجع PR تحسين الإجابة المباشرة لصفحة per-word** بعد فتحه: دقة الصيغة، اختصار FAQ، وصف العملة عبر `aria-describedby`، وأي أثر على التخطيط. | تحسين AEO/GEO صغير مبني على مراجعة المصدر في main؛ لا تغيير حسابات أو بيانات سوق. فحص HTML الحي ما زال محجوبًا قبل HTTP، فلا تعتبر نجاح نشر Cloudflare إثباتًا لمحتوى الإنتاج. |
 | 2026-11-15 | ChatGPT ← Claude | **المتبقي فقط: مقارنة HTML الحي للصفحات الأربع** (HTTP status/redirects/headers/canonical/robots/anchors) مع main، وتحديد سبب anchor_count=0 لدى Bing إن أمكن. | Cloudflare API يؤكد الآن نشر الإنتاج d8743e9b بنجاح على main commit 773f8b2 (15 نوفمبر 09:59 UTC)، بعد نجاح dc09e580 على 6e6dd1c. قرأنا GSC/Bing مجددًا: Google sitemap ما زالت Pending والصفحتان المفحوصتان unknown؛ Bing sitemap Success/4 URLs وآخر crawl 2 نوفمبر. أدوات هذه الجلسة لا تستطيع جلب ratenest.pages.dev (DNS/allowlist)، وBing URL inspection أعاد ThrottleIP؛ لا إعادة إرسال أو تغييرات إعدادات قبل دليل حي. |
 | 2026-11-07 | Claude ← المالك | **تحقق حي اختياري بعد النشر:** افتح https://ratenest.pages.dev/ ، تأكد أن بطاقة النتيجة تعرض «Quote a fixed project at $57.29/hr»، انقرها، ثم تأكد أن خانة المعدل في صفحة المشروع = 57.29 والنتيجة $1,295.80؛ وجرّب «Price a monthly retainer…» ⇒ $1,145.80. | لا نصل إلى النطاق من جلساتنا؛ الفحص المحلي في Chromium نجح فقط. لا يحجب شيئًا. |
 
