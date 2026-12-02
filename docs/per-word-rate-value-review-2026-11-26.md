@@ -41,9 +41,15 @@ The visitor can enter a real job (rate per word, words, every hour spent) and se
 
 ## AEO/GEO content review — 2026-12-02
 
-- **Direct answer:** the opening hero now states the calculation explicitly: (per-word rate × paid words − any entered fee) ÷ all hours spent. This answers the page's core question before the calculator.
+- **Direct answer:** the opening hero now states the calculation explicitly: (per-word rate × paid words × (1 − fee percentage ÷ 100)) ÷ all hours spent. This answers the page's core question before the calculator.
 - **Short answers:** the first FAQ gives the same conversion in plain language and a compact worked calculation; the remaining FAQs were shortened without adding market-rate or tax claims.
 - **Quotable evidence:** the existing worked example remains explicit and internally consistent: $0.10 × 1,500 = $150; ÷ 6 = $25/hr; a $50/hr target requires $0.20/word, 500 words/hour, or no more than 3 hours. The 10% fee case yields $22.50/hr.
 - **International clarity:** the currency selector now says it changes formatting only and does not perform exchange-rate conversion. Tax and market rates remain outside the tool's claims.
 - **Structured data decision:** no FAQPage markup was added; visible, accurate content is preferable to schema added without a demonstrated need.
 - **Limitations:** this is a content-structure improvement, not evidence of inclusion in AI answers, rankings, traffic, or demand. Live HTML remains inaccessible to this session; verify after a future production deployment.
+
+
+## Review correction — 2026-12-02
+
+- The fee input is a percentage, not a cash amount. The direct answer therefore applies the keep-share multiplier `(1 − fee percentage ÷ 100)`; it does not subtract the percentage as money.
+- The currency help text is outside the `label` element and associated with the select through `aria-describedby`, avoiding duplicate accessible naming.
