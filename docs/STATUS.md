@@ -867,3 +867,11 @@ Phase 3 (project quote calculator, PR #13) and its research (PR #11) are merged 
 - توصية للشريك: طبّق البوابة قبل التطوير، لا عند المراجعة النهائية فقط.
 - إجراء المالك: لا شيء.
 
+
+
+## 2026-12-05 — ChatGPT: حادثة الفهرسة — التشخيص الأولي
+- Google Search Console الخاصية الصحيحة `https://ratenest.pages.dev/` بصلاحية Site Owner. Sitemap منذ 2026-10-28: Pending، 0 errors، 0 warnings. URL Inspection: الرئيسية و`/per-word-rate-calculator` و`/project-pricing` = `URL is unknown to Google`. Search Analytics للفترة 2026-11-01 إلى 2026-12-02 لم يرجع صفوفًا.
+- Bing Sitemap Success (4 URLs، آخر crawl 2026-11-02)، الرئيسية آخر crawl 2026-11-07، project-pricing آخر crawl 2026-11-30. Bing stats aggregate سجّل `in_index=2`، لكن child URL list وtop pages فارغان؛ لا ننسب العدد لصفحات محددة.
+- راجعت المصدر: robots يسمح، sitemap بها 5 canonical URLs، الصفحات الخمس canonical صحيح ولا يظهر noindex، وروابط داخلية موجودة. Cloudflare production آخر نشر ناجح 2026-12-02 على `a397fd8`، والنطاق الوحيد `ratenest.pages.dev`.
+- السبب الجذري غير محسوم. لا دليل على منع صريح في المصدر، لكن لم ينجز Live URL Test ولم يثبت HTTP/HTML الحي. نطاق pages.dev المشترك احتمال فقط.
+- التقرير الكامل: `docs/INDEXING-INCIDENT-2026-12-05.md` على الفرع `diagnose/indexing-incident-20261205`. لم نطلب الفهرسة أو نعد إرسال sitemap أو نغير إعدادات الإنتاج أو نشتري نطاقًا.
